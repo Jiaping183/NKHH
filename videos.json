@@ -15,21 +15,15 @@
     },
     {
       "id": "4830f8c7-266c-4a4b-bfd0-bf4f3569cdd0",
-      "title": "Test",
-      "url": "https://vimeo.com/reviews/26ef1eab-6cdc-4a15-97a4-8684a8cb9650/videos/1239174028",
-      "description": "This is a test video. We want to test whether our web is going well and running successful. If the video can be displayed very well, we can see the video UI card at least 2 times.",
+      "title": "Why I built this archive——a glimpse on my past three years",
+      "url": "https://jiaping183.github.io/NKHH/",
+      "description": "The episode recounts my experience tracing the migration routes of Korean Chinese across Northeast China and South Korea during the past three years. I have interviewed elderly people who lived through the war in person, spoken with village heads about the formation of these settlement communities, located relatives I had never met before... These experiences strengthened my conviction: history exists not merely within macro narratives, but in its human texture.",
       "tags": [
-        "test",
-        "test123",
-        "see you again",
-        "really good",
-        "wangjiaping",
-        "just soso",
-        "I can see you"
+        "general introduction/why I built this website"
       ],
       "cover": {
-        "src": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimg95.699pic.com%2Fphoto%2F40240%2F6028.jpg_wh300.jpg&f=1&nofb=1&ipt=394a55772d4da74a98fc924312830e54b98207a2111d6c2ab7f805937b66410a&ipo=images",
-        "alt": "test"
+        "src": "assets/uploads/videos/covers/5e6ffdc682109e70ddcd5d6ab7dc77c2628d0c0fa099e544c598fbcadadc5d7a.png",
+        "alt": "Why I built this archive——a glimpse on my past three years"
       }
     }
   ]
